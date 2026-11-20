@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aventura Digital · Primaria Justo Sierra</title>
+  <meta name="description" content="Plataforma web interactiva para que alumnos de 5.° y 6.° de primaria dominen Word, Excel, PowerPoint e Internet mediante retos escolares." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">
+        <span class="logo-icon">🚀</span>
+        <div class="logo-text">
+          <span class="logo-title">Aventura Digital</span>
+          <span class="logo-subtitle">Primaria Justo Sierra</span>
+        </div>
+      </div>
+      <button class="sidebar-close" id="sidebarClose" aria-label="Cerrar menú">✕</button>
+    </div>
+
+    <nav class="sidebar-nav" id="sidebarNav">
+      <p class="nav-section-label">Introducción</p>
+      <button class="nav-item active" data-module="intro" id="nav-intro">
+        <span class="nav-icon">🌟</span>
+        <span class="nav-text">Bienvenida</span>
+      </button>
+
+      <p class="nav-section-label nav-label-word">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="14" height="14">
+          <rect width="48" height="48" rx="10" fill="#2B7CD3"/>
+          <rect x="6" y="6" width="24" height="36" rx="3" fill="#1a5ea8"/>
+          <rect x="18" y="6" width="24" height="36" rx="3" fill="white"/>
+          <text x="30" y="31" font-size="22" font-weight="900" fill="#2B7CD3" text-anchor="middle" font-family="Arial Black, sans-serif">W</text>
+        </svg>
+        Word
+      </p>
+      <button class="nav-item" data-module="mod1" id="nav-mod1">
+        <span class="nav-num num-word">1</span>
+        <span class="nav-text">Mi Primer Reporte</span>
+      </button>
+      <button class="nav-item" data-module="mod2" id="nav-mod2">
+        <span class="nav-num num-word">2</span>
+        <span class="nav-text">Formato de 10</span>
+      </button>
+      <button class="nav-item" data-module="mod3" id="nav-mod3">
+        <span class="nav-num num-word">3</span>
+        <span class="nav-text">Tablas e Imágenes</span>
+      </button>
+
+      <p class="nav-section-label nav-label-excel">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="14" height="14">
+          <rect width="48" height="48" rx="10" fill="#1D6F42"/>
+          <rect x="6" y="6" width="24" height="36" rx="3" fill="#155230"/>
+          <rect x="18" y="6" width="24" height="36" rx="3" fill="white"/>
+          <text x="30" y="31" font-size="22" font-weight="900" fill="#1D6F42" text-anchor="middle" font-family="Arial Black, sans-serif">X</text>
+        </svg>
+        Excel
+      </p>
+      <button class="nav-item" data-module="mod4" id="nav-mod4">
+        <span class="nav-num num-excel">4</span>
+        <span class="nav-text">La Libreta Mágica</span>
+      </button>
+      <button class="nav-item" data-module="mod5" id="nav-mod5">
+        <span class="nav-num num-excel">5</span>
+        <span class="nav-text">Gráficas de Colores</span>
+      </button>
+      <button class="nav-item" data-module="mod6" id="nav-mod6">
+        <span class="nav-num num-excel">6</span>
+        <span class="nav-text">Fórmulas Inteligentes</span>
+      </button>
+
+      <p class="nav-section-label nav-label-ppt">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="14" height="14">
+          <rect width="48" height="48" rx="10" fill="#D04423"/>
+          <rect x="6" y="6" width="24" height="36" rx="3" fill="#a33318"/>
+          <rect x="18" y="6" width="24" height="36" rx="3" fill="white"/>
+          <text x="30" y="31" font-size="22" font-weight="900" fill="#D04423" text-anchor="middle" font-family="Arial Black, sans-serif">P</text>
+        </svg>
+        PowerPoint
+      </p>
+      <button class="nav-item" data-module="mod7" id="nav-mod7">
+        <span class="nav-num num-ppt">7</span>
+        <span class="nav-text">¡Hora de Exponer!</span>
+      </button>
+
+      <p class="nav-section-label nav-label-web">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="14" height="14">
+          <rect width="48" height="48" rx="10" fill="#6B5FD4"/>
+          <circle cx="24" cy="24" r="13" stroke="white" stroke-width="2.5" fill="none"/>
+          <ellipse cx="24" cy="24" rx="5.5" ry="13" stroke="white" stroke-width="2" fill="none"/>
+          <line x1="11" y1="24" x2="37" y2="24" stroke="white" stroke-width="2"/>
+          <line x1="14" y1="17" x2="34" y2="17" stroke="white" stroke-width="1.5"/>
+          <line x1="14" y1="31" x2="34" y2="31" stroke="white" stroke-width="1.5"/>
+        </svg>
+        Internet
+      </p>
+      <button class="nav-item" data-module="mod8" id="nav-mod8">
+        <span class="nav-num num-web">8</span>
+        <span class="nav-text">Investigador Escolar</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <p>Hecho con 💡 para la Primaria Justo Sierra</p>
+    </div>
+  </aside>
+
+  <!-- ===== OVERLAY ===== -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content" id="mainContent">
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="topbar-breadcrumb" id="topbarBreadcrumb">Bienvenida</div>
+      <div class="topbar-progress">
+        <span id="progressText">1 / 9</span>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill" style="width: 11.1%"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- CONTENT AREA -->
+    <div class="content-area" id="contentArea"></div>
+
+    <!-- NAVIGATION BUTTONS -->
+    <div class="nav-buttons">
+      <button class="nav-btn prev-btn" id="prevBtn" disabled>← Anterior</button>
+      <button class="nav-btn next-btn" id="nextBtn">Siguiente →</button>
+    </div>
+
+    <!-- SCROLL TO TOP BUTTON -->
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Volver arriba">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="22" height="22">
+        <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
